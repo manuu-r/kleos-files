@@ -1,0 +1,58 @@
+{
+ "layers": 2,
+ "thicknessMm": 1.6,
+ "sizeMm": [
+  139.822,
+  120.554
+ ],
+ "material": "FR-4",
+ "copperOz": 1,
+ "finish": "HASL lead-free",
+ "soldermask": "green",
+ "silkscreen": "white",
+ "minTrackMm": 0.2,
+ "minClearanceMm": 0.15,
+ "minDrillMm": 0.2,
+ "stackup": [
+  {
+   "layer": "F.Silkscreen",
+   "kind": "silkscreen",
+   "material": "white epoxy ink"
+  },
+  {
+   "layer": "F.Mask",
+   "kind": "solder mask",
+   "material": "green LPI",
+   "thicknessMm": 0.01
+  },
+  {
+   "layer": "F.Cu",
+   "kind": "copper",
+   "material": "1 oz copper",
+   "thicknessMm": 0.035
+  },
+  {
+   "layer": "Core",
+   "kind": "dielectric",
+   "material": "FR-4, Tg 130\u2013140",
+   "thicknessMm": 1.51
+  },
+  {
+   "layer": "B.Cu",
+   "kind": "copper",
+   "material": "1 oz copper",
+   "thicknessMm": 0.035
+  },
+  {
+   "layer": "B.Mask",
+   "kind": "solder mask",
+   "material": "green LPI",
+   "thicknessMm": 0.01
+  },
+  {
+   "layer": "B.Silkscreen",
+   "kind": "silkscreen",
+   "material": "white epoxy ink"
+  }
+ ]
+}
